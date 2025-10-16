@@ -33,3 +33,15 @@ export interface GithubUser {
   created_at: Date;
   updated_at: Date;
 }
+
+export interface GithubRepo {
+  id: number;
+  name: string;
+  full_name: string;
+  owner: GithubUser;
+  html_url: string;
+  description: string;
+  created_at: string;
+  updated_at: string;
+  language: string;
+}
